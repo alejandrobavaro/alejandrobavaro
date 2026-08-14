@@ -32,27 +32,9 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 
 ---
 
-## Proyectos destacados
+## Los 61 proyectos
 
-| Proyecto | Qué resuelve | |
-|---|---|---|
-| **Mundo Libros Digitales** | Tienda de ebooks con entrega automática por email, panel de cliente, panel de administración y pagos con Mercado Pago. Backend propio en Express. | [Abrir](https://mundolibrosdigitales.com.ar/) |
-| **Casa del Mar** | Estancia histórica con salón de eventos, casa de té y parrilla. Galería, carta y consulta de fechas disponibles. | [Abrir](https://casadelmar.com.ar/) |
-| **Auto Ventas** | Gestión de concesionarias: catálogo público de vehículos y, del lado privado, ventas, alquileres, clientes, proveedores y stock. | [Abrir](https://auto-ventas-system.netlify.app/) |
-| **Inmo System** | Gestión inmobiliaria: propiedades publicadas del lado público, contratos, planillas y rendiciones del administrativo. | [Abrir](https://inmosystem.netlify.app/) |
-| **Expensas** | Administración de consorcios: liquidación de expensas, carga de reclamos y acceso de cada propietario a su cuenta. | [Abrir](https://expensasconsorciosadm.netlify.app/) |
-| **Cosmocam** | Cabina de fotos online para eventos con filtros, máscaras AR, GIF y cabinas temáticas. Los invitados sacan fotos desde el celular. | [Abrir](https://cabinafotograficacosmocam.netlify.app/) |
-| **Menú QR** | El cliente escanea, pide desde la mesa y la comanda entra directo a cocina. Panel para administrar carta y pedidos. | [Abrir](https://sistemaqrmenurpedidos.netlify.app/) |
-| **Rockola Chords** | Miles de acordes, tablaturas y letras con transposición de tono y vista en hoja A4 para tocar en vivo. | [Abrir](https://rockola-chords.netlify.app/) |
-| **Turnos Banco** | Gestión de colas y prioridades: turno desde el kiosko y seguimiento de la atención en las pantallas de sala. | [Abrir](https://sistematurnosbanco.netlify.app/pantalla/turnos) |
-| **VHS Videoclub** | Videoclub retro online con catálogo de cine clásico y la estética de una videotienda de los 80. | [Abrir](https://vhsvideoclubonline.netlify.app/) |
-
----
-
-## Los 61 proyectos, por rubro
-
-<details>
-<summary><strong>Eventos y Celebraciones</strong> · 9 proyectos</summary>
+### 01 · Eventos y Celebraciones
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -66,10 +48,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Confirmar Asistencia**](https://confirmarasistenciaevento.netlify.app/) | Confirmación de asistencia online: el invitado responde desde el link y el organizador ve el conteo actualizado, con menús especiales y acompañantes. |
 | [**QR Social**](https://qrsocial.netlify.app/) | Red social privada del evento: se entra escaneando un QR y solo los invitados ven las fotos, los mensajes y el muro compartido. |
 
-</details>
-
-<details>
-<summary><strong>Gastronomía</strong> · 5 proyectos</summary>
+### 02 · Gastronomía
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -79,10 +58,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Menú QR**](https://sistemaqrmenurpedidos.netlify.app/) | Menú digital por QR para restaurantes: el cliente escanea, pide desde la mesa y la comanda entra directo a cocina. Panel para administrar carta y pedidos. |
 | [**Only Tortas**](https://onlytortas.netlify.app/) | Tortas artesanales por encargo para cumpleaños y casamientos. Catálogo por tipo, armado del pedido y reserva con seña por Mercado Pago. |
 
-</details>
-
-<details>
-<summary><strong>Tiendas y Comercios</strong> · 8 proyectos</summary>
+### 03 · Tiendas y Comercios
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -95,10 +71,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Plantitas de Elina**](https://lasplantitasdeelina.netlify.app/) | Vivero especializado en plantas de interior, exterior y suculentas, con guía de cuidados y envío a domicilio. |
 | [**Personaliza**](https://personaliza.netlify.app/) | Plataforma para emprendedores que venden productos personalizados: el cliente arma su diseño y ve el resultado antes de comprar. |
 
-</details>
-
-<details>
-<summary><strong>Música</strong> · 7 proyectos</summary>
+### 04 · Música
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -110,10 +83,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**MP3 DJ**](https://reproductormp3dj.netlify.app/) | Reproductor de música web con listado completo de temas y control de reproducción continua. |
 | [**Gondra Estudio**](https://gondraestudioturnossalaensayo.netlify.app/) | Salas de ensayo y estudio de grabación en Mar del Plata: equipamiento, acústica tratada y reserva de sala por horario desde la web. |
 
-</details>
-
-<details>
-<summary><strong>Audiovisual y Fotografía</strong> · 3 proyectos</summary>
+### 05 · Audiovisual y Fotografía
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -121,10 +91,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Gondra Live**](https://gondralivestreaming.netlify.app/) | Plataforma de transmisiones en vivo con programación anunciada y archivo de streams anteriores para ver on demand. |
 | [**VHS Videoclub**](https://vhsvideoclubonline.netlify.app/) | Videoclub retro online: catálogo de cine clásico y de culto con la estética de una videotienda de los 80. Un Netflix de otra época. |
 
-</details>
-
-<details>
-<summary><strong>Consorcios e Inmobiliaria</strong> · 6 proyectos</summary>
+### 06 · Consorcios e Inmobiliaria
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -135,10 +102,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Capacitaciones ADM**](https://capacitacionesadm.netlify.app/) | Formación para administradores de consorcios: cursos, material descargable y herramientas de gestión. |
 | [**Inmo System**](https://inmosystem.netlify.app/) | Sistema de gestión inmobiliaria: propiedades publicadas del lado público y contratos, planillas y rendiciones del lado administrativo. |
 
-</details>
-
-<details>
-<summary><strong>Automotor y Talleres</strong> · 3 proyectos</summary>
+### 07 · Automotor y Talleres
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -146,10 +110,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Taller Mecánico**](https://taller-mecanico-system.netlify.app/) | Sistema para talleres mecánicos: órdenes de trabajo, repuestos, clientes e historia clínica completa de cada vehículo. |
 | [**Taller de Emilio**](https://eltallerdeemilio.netlify.app/) | Carpintería y restauración: muebles y objetos con historia recuperados con técnicas artesanales. Galería de trabajos y pedido de presupuesto. |
 
-</details>
-
-<details>
-<summary><strong>Turnos y Servicios</strong> · 4 proyectos</summary>
+### 08 · Turnos y Servicios
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -158,10 +119,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Felita Vet**](https://felitasistemvet.netlify.app/) | Sistema para centros de rehabilitación veterinaria: pacientes y dueños, turnos, tratamientos, productos y ventas en un solo lugar. |
 | [**Staff Service**](https://staffserviceparaelhogar.netlify.app/) | Directorio de oficios para el hogar: plomeros, electricistas, carpinteros. Búsqueda por rubro y zona, con perfiles y contacto directo. |
 
-</details>
-
-<details>
-<summary><strong>Productividad y Finanzas</strong> · 10 proyectos</summary>
+### 09 · Productividad y Finanzas
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -176,10 +134,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Mis Ingresos**](https://misingresosintegrales-porfolio.netlify.app/) | Control de ingresos mensuales: registro por origen, totales y evolución mes a mes. |
 | [**Dolar Chito**](https://dolarchito.netlify.app/) | Cotización del dólar en Argentina actualizada: oficial, blue y financieros en una sola pantalla. |
 
-</details>
-
-<details>
-<summary><strong>Juegos</strong> · 4 proyectos</summary>
+### 10 · Juegos
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -188,21 +143,12 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Chulus Games**](https://chulusgames.vercel.app/) | Colección de juegos interactivos de casino y entretenimiento para jugar online. |
 | [**Ocho Escalones**](https://juegoconocimi.netlify.app/) | Juego de preguntas y respuestas por niveles: se avanza escalón por escalón hasta llegar al último. |
 
-</details>
-
-<details>
-<summary><strong>Gondra World Dev</strong> · 2 proyectos</summary>
+### 11 · Gondra World Dev
 
 | Proyecto | Qué resuelve |
 |---|---|
 | [**Gondra World HTML**](https://alejandrobavaro.github.io/gondraworld-dev/) | Este mismo portfolio en su versión HTML, publicado en GitHub Pages. |
 | [**Gondra World Dev**](https://gondraworld-dev-servicios.netlify.app/) | Sitio comercial de Gondra World Dev: servicios de desarrollo web, tiendas online y sistemas a medida, con contratación y seña online. |
-
-</details>
-
-<p align="center">
-  <a href="https://alejandrobavaro.github.io/gondraworld-dev/"><strong>Ver el porfolio completo →</strong></a>
-</p>
 
 ---
 
