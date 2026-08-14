@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/alejandrobavaro/alejandrobavaro/main/banner.png" alt="Gondra World" width="100%" />
+</p>
+
 <h1 align="center">Ale Bavaro · Ale Gondra</h1>
 
 <p align="center">
@@ -33,6 +37,12 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 ---
 
 ## Los 61 proyectos
+
+<p align="center">
+  <a href="https://alejandrobavaro.github.io/gondraworld-dev/">
+    <img src="https://raw.githubusercontent.com/alejandrobavaro/alejandrobavaro/main/proyectos.png" alt="Los 61 proyectos de Gondra World" width="100%" />
+  </a>
+</p>
 
 ### 01 · Tiendas y Comercios
 
