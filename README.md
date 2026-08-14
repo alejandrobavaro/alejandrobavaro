@@ -10,15 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://gondraworld-dev-servicios.netlify.app/">Gondra World Dev</a> ·
-  <a href="https://alejandrobavaro.github.io/gondraworld-dev/">Porfolio completo</a> ·
-  <a href="https://www.linkedin.com/in/alejandro-bavaro-a87a66235">LinkedIn</a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/proyectos_publicados-61-0D6E62?style=flat-square" alt="61 proyectos publicados" />
-  <img src="https://img.shields.io/badge/rubros-11-0D6E62?style=flat-square" alt="11 rubros" />
-  <img src="https://img.shields.io/badge/desde-1997_en_escena-555?style=flat-square" alt="Desde 1997" />
+  <img src="https://img.shields.io/badge/proyectos_publicados-61-64FFDA?style=for-the-badge&labelColor=0A192F" alt="61 proyectos publicados" />
+  <img src="https://img.shields.io/badge/rubros-11-64FFDA?style=for-the-badge&labelColor=0A192F" alt="11 rubros" />
+  <img src="https://img.shields.io/badge/Mar_del_Plata-8892B0?style=for-the-badge&labelColor=0A192F" alt="Mar del Plata, Argentina" />
 </p>
 
 ---
@@ -31,12 +25,11 @@ Soy Técnico Superior en Programación y Licenciado en Comunicación Audiovisual
 Esa segunda mitad se nota: filmo, edito y armo la identidad visual de cada proyecto,
 así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 
-> Los repositorios son privados porque son trabajos de clientes.
-> Los enlaces de abajo van directo a los sitios funcionando.
-
----
-
-## Los 61 proyectos
+<p align="center">
+  <a href="https://alejandrobavaro.github.io/gondraworld-dev/"><img src="https://img.shields.io/badge/Ver_los_61_proyectos-64FFDA?style=for-the-badge&labelColor=0A192F&color=64FFDA" alt="Ver el porfolio" /></a>
+  &nbsp;
+  <a href="https://gondraworld-dev-servicios.netlify.app/"><img src="https://img.shields.io/badge/Gondra_World_Dev-0A192F?style=for-the-badge&labelColor=0A192F&color=8892B0" alt="Gondra World Dev" /></a>
+</p>
 
 <p align="center">
   <a href="https://alejandrobavaro.github.io/gondraworld-dev/">
@@ -44,121 +37,128 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
   </a>
 </p>
 
+> Los repositorios son privados: son trabajos de clientes.
+> Las direcciones de cada sitio están en el porfolio.
+
+---
+
+## Qué hay hecho
+
 ### 01 · Tiendas y Comercios
 
 | Proyecto | Qué resuelve |
 |---|---|
-| [**Mundo Libros Digitales**](https://mundolibrosdigitales.com.ar/) | Tienda de ebooks y guías en PDF, EPUB y audiolibro. Entrega automática por email al pagar, panel del cliente para descargar y panel de administración con backend propio. |
-| [**Lina Bazar**](https://linatiendabazar.netlify.app/) | Tienda de bazar, decoración y artículos para el hogar. Catálogo navegable por ambiente y carrito de compra. |
-| [**Puchulita**](https://puchulitatiendamusicalinfantil.netlify.app/) | Tienda de instrumentos y juguetes musicales para chicos, con catálogo por edad y compra online. |
-| [**Ferí Usados**](https://feriusadostienda.netlify.app/) | Marketplace de artículos usados seleccionados: se publica, se busca por rubro y se cierra la venta dentro del sitio. |
-| [**Polirubro Don Juan**](https://polirubrodonjuan.netlify.app/) | Almacén, quiosco, librería y juguetería de barrio con pedido online. El catálogo completo del comercio en la web. |
-| [**Deira**](https://deira.netlify.app/) | Carteras de cuero personalizadas: colección, elección de materiales y color, y pedido a medida. |
-| [**Plantitas de Elina**](https://lasplantitasdeelina.netlify.app/) | Vivero especializado en plantas de interior, exterior y suculentas, con guía de cuidados y envío a domicilio. |
-| [**Personaliza**](https://personaliza.netlify.app/) | Plataforma para emprendedores que venden productos personalizados: el cliente arma su diseño y ve el resultado antes de comprar. |
+| **Mundo Libros Digitales** | Tienda de ebooks y guías en PDF, EPUB y audiolibro. Entrega automática por email al pagar, panel del cliente para descargar y panel de administración con backend propio. |
+| **Lina Bazar** | Tienda de bazar, decoración y artículos para el hogar. Catálogo navegable por ambiente y carrito de compra. |
+| **Puchulita** | Tienda de instrumentos y juguetes musicales para chicos, con catálogo por edad y compra online. |
+| **Ferí Usados** | Marketplace de artículos usados seleccionados: se publica, se busca por rubro y se cierra la venta dentro del sitio. |
+| **Polirubro Don Juan** | Almacén, quiosco, librería y juguetería de barrio con pedido online. El catálogo completo del comercio en la web. |
+| **Deira** | Carteras de cuero personalizadas: colección, elección de materiales y color, y pedido a medida. |
+| **Plantitas de Elina** | Vivero especializado en plantas de interior, exterior y suculentas, con guía de cuidados y envío a domicilio. |
+| **Personaliza** | Plataforma para emprendedores que venden productos personalizados: el cliente arma su diseño y ve el resultado antes de comprar. |
 
 ### 02 · Gastronomía
 
 | Proyecto | Qué resuelve |
 |---|---|
-| [**Casa del Mar**](https://casadelmar.com.ar/) | Estancia histórica de Mar del Plata con salón de eventos, casa de té y parrilla. Sitio institucional con galería, carta y consulta de fechas disponibles. |
-| [**90s Bar**](https://90sbar.netlify.app/) | Bar temático noventoso en Mar del Plata: carta de tragos, agenda de shows en vivo y reservas de mesa. |
-| [**Pirula Tequeños**](https://pirulatequenos.netlify.app/) | Tequeñería con pedido online: tequeños artesanales, versiones gourmet y combos, con armado del pedido y envío. |
-| [**Menú QR**](https://sistemaqrmenurpedidos.netlify.app/) | Menú digital por QR para restaurantes: el cliente escanea, pide desde la mesa y la comanda entra directo a cocina. Panel para administrar carta y pedidos. |
-| [**Only Tortas**](https://onlytortas.netlify.app/) | Tortas artesanales por encargo para cumpleaños y casamientos. Catálogo por tipo, armado del pedido y reserva con seña por Mercado Pago. |
+| **Casa del Mar** | Estancia histórica de Mar del Plata con salón de eventos, casa de té y parrilla. Sitio institucional con galería, carta y consulta de fechas disponibles. |
+| **90s Bar** | Bar temático noventoso en Mar del Plata: carta de tragos, agenda de shows en vivo y reservas de mesa. |
+| **Pirula Tequeños** | Tequeñería con pedido online: tequeños artesanales, versiones gourmet y combos, con armado del pedido y envío. |
+| **Menú QR** | Menú digital por QR para restaurantes: el cliente escanea, pide desde la mesa y la comanda entra directo a cocina. Panel para administrar carta y pedidos. |
+| **Only Tortas** | Tortas artesanales por encargo para cumpleaños y casamientos. Catálogo por tipo, armado del pedido y reserva con seña por Mercado Pago. |
 
 ### 03 · Eventos y Celebraciones
 
 | Proyecto | Qué resuelve |
 |---|---|
-| [**Cosmocam**](https://cabinafotograficacosmocam.netlify.app/) | Cabina de fotos online para eventos: filtros, accesorios, máscaras AR, GIF y cabinas temáticas. Los invitados sacan fotos desde el celular y todo queda en una galería del evento. |
-| [**Nos Casamos**](https://noscasamos-aleyfabi.netlify.app/) | Sitio completo de casamiento: información, confirmación de asistencia, galería de fotos y videos, mensajes de invitados y lista de regalos. |
-| [**Heyou**](https://heyoueventos.netlify.app/) | Productora de eventos: bodas, corporativos y fiestas temáticas. Catálogo de servicios, galería de producciones y pedido de presupuesto online. |
-| [**Mensajes en Pantalla**](https://msjspantallaeventos.netlify.app/) | Los invitados mandan mensajes, fotos y videos desde el celular y aparecen en vivo en la pantalla del salón. Panel moderado para aprobar qué se proyecta. |
-| [**Lista Tareas**](https://listadetareaseventos.netlify.app/) | Checklist de organización de un evento: tareas por etapa, responsables, vencimientos y avance general para no llegar corriendo. |
-| [**Asignación de Mesas**](https://asignacionmesasinvitados.netlify.app/) | Armado del plano de mesas: se ubican los invitados arrastrándolos, se controla capacidad por mesa y se exporta el plano final para el salón. |
-| [**Tarjetas**](https://tarjetasinvitaciones.netlify.app/) | Invitaciones digitales personalizables: se elige diseño, se cargan los datos del evento y se envía por WhatsApp con link propio para cada invitado. |
-| [**Confirmar Asistencia**](https://confirmarasistenciaevento.netlify.app/) | Confirmación de asistencia online: el invitado responde desde el link y el organizador ve el conteo actualizado, con menús especiales y acompañantes. |
-| [**QR Social**](https://qrsocial.netlify.app/) | Red social privada del evento: se entra escaneando un QR y solo los invitados ven las fotos, los mensajes y el muro compartido. |
+| **Cosmocam** | Cabina de fotos online para eventos: filtros, accesorios, máscaras AR, GIF y cabinas temáticas. Los invitados sacan fotos desde el celular y todo queda en una galería del evento. |
+| **Nos Casamos** | Sitio completo de casamiento: información, confirmación de asistencia, galería de fotos y videos, mensajes de invitados y lista de regalos. |
+| **Heyou** | Productora de eventos: bodas, corporativos y fiestas temáticas. Catálogo de servicios, galería de producciones y pedido de presupuesto online. |
+| **Mensajes en Pantalla** | Los invitados mandan mensajes, fotos y videos desde el celular y aparecen en vivo en la pantalla del salón. Panel moderado para aprobar qué se proyecta. |
+| **Lista Tareas** | Checklist de organización de un evento: tareas por etapa, responsables, vencimientos y avance general para no llegar corriendo. |
+| **Asignación de Mesas** | Armado del plano de mesas: se ubican los invitados arrastrándolos, se controla capacidad por mesa y se exporta el plano final para el salón. |
+| **Tarjetas** | Invitaciones digitales personalizables: se elige diseño, se cargan los datos del evento y se envía por WhatsApp con link propio para cada invitado. |
+| **Confirmar Asistencia** | Confirmación de asistencia online: el invitado responde desde el link y el organizador ve el conteo actualizado, con menús especiales y acompañantes. |
+| **QR Social** | Red social privada del evento: se entra escaneando un QR y solo los invitados ven las fotos, los mensajes y el muro compartido. |
 
 ### 04 · Consorcios e Inmobiliaria
 
 | Proyecto | Qué resuelve |
 |---|---|
-| [**Grupo Administración Bavaro**](https://grupoadministracionbavaro.netlify.app/) | Administración de consorcios de Mar del Plata: sitio institucional con portal privado para propietarios, expensas y planificación de mantenimiento. |
-| [**Expensas**](https://expensasconsorciosadm.netlify.app/) | Plataforma privada de administración de consorcios: liquidación de expensas, carga de reclamos y acceso de cada propietario a su cuenta. |
-| [**Asambleas**](https://asambleas.netlify.app/) | Asambleas de consorcio digitales: toma de asistencia, cálculo automático de quórum, votación por ítem y exportación del acta. |
-| [**Datos Rápidos**](https://datos-rapidos-documentos-consorcios.netlify.app/) | Gestión documental para administraciones: digitaliza y ordena la documentación de cada edificio para encontrarla al instante. |
-| [**Capacitaciones ADM**](https://capacitacionesadm.netlify.app/) | Formación para administradores de consorcios: cursos, material descargable y herramientas de gestión. |
-| [**Inmo System**](https://inmosystem.netlify.app/) | Sistema de gestión inmobiliaria: propiedades publicadas del lado público y contratos, planillas y rendiciones del lado administrativo. |
+| **Grupo Administración Bavaro** | Administración de consorcios de Mar del Plata: sitio institucional con portal privado para propietarios, expensas y planificación de mantenimiento. |
+| **Expensas** | Plataforma privada de administración de consorcios: liquidación de expensas, carga de reclamos y acceso de cada propietario a su cuenta. |
+| **Asambleas** | Asambleas de consorcio digitales: toma de asistencia, cálculo automático de quórum, votación por ítem y exportación del acta. |
+| **Datos Rápidos** | Gestión documental para administraciones: digitaliza y ordena la documentación de cada edificio para encontrarla al instante. |
+| **Capacitaciones ADM** | Formación para administradores de consorcios: cursos, material descargable y herramientas de gestión. |
+| **Inmo System** | Sistema de gestión inmobiliaria: propiedades publicadas del lado público y contratos, planillas y rendiciones del lado administrativo. |
 
 ### 05 · Automotor y Talleres
 
 | Proyecto | Qué resuelve |
 |---|---|
-| [**Auto Ventas**](https://auto-ventas-system.netlify.app/) | Sistema de gestión para concesionarias: catálogo público de vehículos y, del lado privado, ventas, alquileres, clientes, proveedores y stock. |
-| [**Taller Mecánico**](https://taller-mecanico-system.netlify.app/) | Sistema para talleres mecánicos: órdenes de trabajo, repuestos, clientes e historia clínica completa de cada vehículo. |
-| [**Taller de Emilio**](https://eltallerdeemilio.netlify.app/) | Carpintería y restauración: muebles y objetos con historia recuperados con técnicas artesanales. Galería de trabajos y pedido de presupuesto. |
+| **Auto Ventas** | Sistema de gestión para concesionarias: catálogo público de vehículos y, del lado privado, ventas, alquileres, clientes, proveedores y stock. |
+| **Taller Mecánico** | Sistema para talleres mecánicos: órdenes de trabajo, repuestos, clientes e historia clínica completa de cada vehículo. |
+| **Taller de Emilio** | Carpintería y restauración: muebles y objetos con historia recuperados con técnicas artesanales. Galería de trabajos y pedido de presupuesto. |
 
 ### 06 · Turnos y Servicios
 
 | Proyecto | Qué resuelve |
 |---|---|
-| [**Turnos Banco**](https://sistematurnosbanco.netlify.app/pantalla/turnos) | Gestión de colas y prioridades: el cliente saca turno en el kiosko y sigue la atención en las pantallas de sala. Panel para los puestos de atención. |
-| [**Turnos Canchas**](https://sistematurnoscanchas.netlify.app/) | Reserva de canchas de fútbol, pádel y tenis: grilla de horarios en vivo, reserva online y confirmación con seña del 50%. |
-| [**Felita Vet**](https://felitasistemvet.netlify.app/) | Sistema para centros de rehabilitación veterinaria: pacientes y dueños, turnos, tratamientos, productos y ventas en un solo lugar. |
-| [**Staff Service**](https://staffserviceparaelhogar.netlify.app/) | Directorio de oficios para el hogar: plomeros, electricistas, carpinteros. Búsqueda por rubro y zona, con perfiles y contacto directo. |
+| **Turnos Banco** | Gestión de colas y prioridades: el cliente saca turno en el kiosko y sigue la atención en las pantallas de sala. Panel para los puestos de atención. |
+| **Turnos Canchas** | Reserva de canchas de fútbol, pádel y tenis: grilla de horarios en vivo, reserva online y confirmación con seña del 50%. |
+| **Felita Vet** | Sistema para centros de rehabilitación veterinaria: pacientes y dueños, turnos, tratamientos, productos y ventas en un solo lugar. |
+| **Staff Service** | Directorio de oficios para el hogar: plomeros, electricistas, carpinteros. Búsqueda por rubro y zona, con perfiles y contacto directo. |
 
 ### 07 · Audiovisual y Fotografía
 
 | Proyecto | Qué resuelve |
 |---|---|
-| [**Gondra Fotografía**](https://gondrafotografia.netlify.app/) | Sitio del fotógrafo: galerías por tipo de sesión, book online y contacto directo para reservar fecha. |
-| [**Gondra Live**](https://gondralivestreaming.netlify.app/) | Plataforma de transmisiones en vivo con programación anunciada y archivo de streams anteriores para ver on demand. |
-| [**VHS Videoclub**](https://vhsvideoclubonline.netlify.app/) | Videoclub retro online: catálogo de cine clásico y de culto con la estética de una videotienda de los 80. Un Netflix de otra época. |
+| **Gondra Fotografía** | Sitio del fotógrafo: galerías por tipo de sesión, book online y contacto directo para reservar fecha. |
+| **Gondra Live** | Plataforma de transmisiones en vivo con programación anunciada y archivo de streams anteriores para ver on demand. |
+| **VHS Videoclub** | Videoclub retro online: catálogo de cine clásico y de culto con la estética de una videotienda de los 80. Un Netflix de otra época. |
 
 ### 08 · Música
 
 | Proyecto | Qué resuelve |
 |---|---|
-| [**Almango Pop Music**](https://almangopopmusic.netlify.app/) | Banda de música original de Mar del Plata desde 1997: cinco discos propios, videoclips, cancioneros con acordes y karaoke. |
-| [**Almango Covers**](https://almangopopcovers.netlify.app/) | Banda de covers acústicos con más de 29 años en escena: repertorio de hits del pop y rock de los 70, 80 y 90, con agenda de shows. |
-| [**Alegondra Music**](https://alegondramusic.netlify.app/) | Sitio del solista de pop rock: canciones originales, videoclips y agenda de presentaciones. |
-| [**Manojo de Uvas**](https://manojodeuvas.netlify.app/) | Banda de rock de Mar del Plata desde 2001: canciones con letras y acordes, videoclips y Club de Fans. |
-| [**Rockola Chords**](https://rockola-chords.netlify.app/) | Cancionero online para músicos: miles de acordes, tablaturas y letras, con transposición de tono y vista en hoja A4 para tocar en vivo. |
-| [**MP3 DJ**](https://reproductormp3dj.netlify.app/) | Reproductor de música web con listado completo de temas y control de reproducción continua. |
-| [**Gondra Estudio**](https://gondraestudioturnossalaensayo.netlify.app/) | Salas de ensayo y estudio de grabación en Mar del Plata: equipamiento, acústica tratada y reserva de sala por horario desde la web. |
+| **Almango Pop Music** | Banda de música original de Mar del Plata desde 1997: cinco discos propios, videoclips, cancioneros con acordes y karaoke. |
+| **Almango Covers** | Banda de covers acústicos con más de 29 años en escena: repertorio de hits del pop y rock de los 70, 80 y 90, con agenda de shows. |
+| **Alegondra Music** | Sitio del solista de pop rock: canciones originales, videoclips y agenda de presentaciones. |
+| **Manojo de Uvas** | Banda de rock de Mar del Plata desde 2001: canciones con letras y acordes, videoclips y Club de Fans. |
+| **Rockola Chords** | Cancionero online para músicos: miles de acordes, tablaturas y letras, con transposición de tono y vista en hoja A4 para tocar en vivo. |
+| **MP3 DJ** | Reproductor de música web con listado completo de temas y control de reproducción continua. |
+| **Gondra Estudio** | Salas de ensayo y estudio de grabación en Mar del Plata: equipamiento, acústica tratada y reserva de sala por horario desde la web. |
 
 ### 09 · Productividad y Finanzas
 
 | Proyecto | Qué resuelve |
 |---|---|
-| [**Calculadora Retro**](https://calculadoraretro.netlify.app/) | Calculadora con estética de los 80, pensada para usarse rápido desde cualquier dispositivo. |
-| [**Temporizador**](https://temporizadordetareas.netlify.app/) | Cronómetro y temporizador para trabajar por bloques y medir cuánto lleva realmente cada tarea. |
-| [**Mini Notas**](https://mininotas.netlify.app/) | Notas rápidas de oficina, accesibles desde cualquier dispositivo y siempre a mano. |
-| [**Mi Agendita**](https://miagendita.netlify.app/) | Calendario de pagos con recordatorios: cargás los vencimientos y no se te pasa ninguno. |
-| [**Útiles Oficina**](https://utilesoficina.netlify.app/) | Kit de herramientas para el día a día de oficina: calculadora, dólar hoy, temporizador, agenda de pagos y notas, todo en un lugar. |
-| [**Tareas en Proceso**](https://tareasenproceso.netlify.app/) | Tablero Kanban para mover tareas por estado y ver de un vistazo en qué está cada cosa. |
-| [**Coordinemos**](https://cordinemosproyectos.netlify.app/) | Coordinación de proyectos en equipo: seguimiento de avances, aportes de cada integrante y estado general del proyecto. |
-| [**Mis Gastos**](https://misgastosintegrales-porfolio.netlify.app/) | Control de gastos mensuales: carga por categoría, totales del mes y comparación entre períodos. |
-| [**Mis Ingresos**](https://misingresosintegrales-porfolio.netlify.app/) | Control de ingresos mensuales: registro por origen, totales y evolución mes a mes. |
-| [**Dolar Chito**](https://dolarchito.netlify.app/) | Cotización del dólar en Argentina actualizada: oficial, blue y financieros en una sola pantalla. |
+| **Calculadora Retro** | Calculadora con estética de los 80, pensada para usarse rápido desde cualquier dispositivo. |
+| **Temporizador** | Cronómetro y temporizador para trabajar por bloques y medir cuánto lleva realmente cada tarea. |
+| **Mini Notas** | Notas rápidas de oficina, accesibles desde cualquier dispositivo y siempre a mano. |
+| **Mi Agendita** | Calendario de pagos con recordatorios: cargás los vencimientos y no se te pasa ninguno. |
+| **Útiles Oficina** | Kit de herramientas para el día a día de oficina: calculadora, dólar hoy, temporizador, agenda de pagos y notas, todo en un lugar. |
+| **Tareas en Proceso** | Tablero Kanban para mover tareas por estado y ver de un vistazo en qué está cada cosa. |
+| **Coordinemos** | Coordinación de proyectos en equipo: seguimiento de avances, aportes de cada integrante y estado general del proyecto. |
+| **Mis Gastos** | Control de gastos mensuales: carga por categoría, totales del mes y comparación entre períodos. |
+| **Mis Ingresos** | Control de ingresos mensuales: registro por origen, totales y evolución mes a mes. |
+| **Dolar Chito** | Cotización del dólar en Argentina actualizada: oficial, blue y financieros en una sola pantalla. |
 
 ### 10 · Juegos
 
 | Proyecto | Qué resuelve |
 |---|---|
-| [**Tetris**](https://juegotetris.netlify.app/) | El Tetris clásico jugable en el navegador, con puntaje y niveles de velocidad. |
-| [**La Rule**](https://larule.netlify.app/) | Juego de la botella para reuniones: gira, elige y propone la prenda. |
-| [**Chulus Games**](https://chulusgames.vercel.app/) | Colección de juegos interactivos de casino y entretenimiento para jugar online. |
-| [**Ocho Escalones**](https://juegoconocimi.netlify.app/) | Juego de preguntas y respuestas por niveles: se avanza escalón por escalón hasta llegar al último. |
+| **Tetris** | El Tetris clásico jugable en el navegador, con puntaje y niveles de velocidad. |
+| **La Rule** | Juego de la botella para reuniones: gira, elige y propone la prenda. |
+| **Chulus Games** | Colección de juegos interactivos de casino y entretenimiento para jugar online. |
+| **Ocho Escalones** | Juego de preguntas y respuestas por niveles: se avanza escalón por escalón hasta llegar al último. |
 
 ### 11 · Gondra World Dev
 
 | Proyecto | Qué resuelve |
 |---|---|
-| [**Gondra World HTML**](https://alejandrobavaro.github.io/gondraworld-dev/) | Este mismo porfolio en su versión HTML, publicado en GitHub Pages. |
-| [**Gondra World Dev**](https://gondraworld-dev-servicios.netlify.app/) | Sitio comercial de Gondra World Dev: servicios de desarrollo web, tiendas online y sistemas a medida, con contratación y seña online. |
+| **Gondra World HTML** | Este mismo porfolio en su versión HTML, publicado en GitHub Pages. |
+| **Gondra World Dev** | Sitio comercial de Gondra World Dev: servicios de desarrollo web, tiendas online y sistemas a medida, con contratación y seña online. |
 
 ---
 
@@ -182,13 +182,26 @@ edición de video y fotografía · identidad visual.
 
 ---
 
+## Cómo trabajo
+
+**Primero el negocio, después el código.** Antes de escribir una línea entiendo cómo
+vende, cobra y se organiza el cliente. Por eso ningún sistema es una plantilla
+rellenada: el de la concesionaria maneja stock y alquileres, el del taller maneja
+historia clínica de cada auto, el del consorcio maneja quórum y votaciones.
+
+**La parte visual también la hago yo.** Logo, fotos, video, animaciones. El cliente
+no tiene que salir a buscar un diseñador aparte.
+
+**Entrego funcionando.** Deploy, dominio, certificado y panel de administración
+andando, no un zip con archivos.
+
+---
+
 ## Música
 
-Además del código, hago música desde 1997. Sitios propios de las bandas y proyectos:
-[Almango Pop Music](https://almangopopmusic.netlify.app/) ·
-[Almango Pop Covers](https://almangopopcovers.netlify.app/) ·
-[Ale Gondra Music](https://alegondramusic.netlify.app/) ·
-[Manojo de Uvas](https://manojodeuvas.netlify.app/)
+Además del código, hago música desde 1997: cinco discos con Almango Pop Music,
+shows con Almango Pop Covers, un proyecto solista y una banda de rock con amigos.
+Varias de las webs de arriba son de esos proyectos.
 
 ---
 
@@ -196,8 +209,11 @@ Además del código, hago música desde 1997. Sitios propios de las bandas y pro
 
 ¿Necesitás un sistema para tu negocio?
 
-<p>
-  <a href="https://gondraworld-dev-servicios.netlify.app/"><strong>gondraworld-dev-servicios.netlify.app</strong></a><br />
+<p align="center">
+  <a href="https://gondraworld-dev-servicios.netlify.app/"><strong>gondraworld-dev-servicios.netlify.app</strong></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/alejandro-bavaro-a87a66235">LinkedIn</a> ·
   <a href="https://instagram.com/alegondramusic">Instagram</a> ·
   <a href="https://youtube.com/@almangopopmusic">YouTube</a> ·
