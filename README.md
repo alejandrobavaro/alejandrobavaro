@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/proyectos_publicados-61-64FFDA?style=for-the-badge&labelColor=0A192F" alt="61 proyectos publicados" />
+  <img src="https://img.shields.io/badge/proyectos_publicados-57-64FFDA?style=for-the-badge&labelColor=0A192F" alt="57 proyectos publicados" />
   <img src="https://img.shields.io/badge/rubros-11-64FFDA?style=for-the-badge&labelColor=0A192F" alt="11 rubros" />
   <img src="https://img.shields.io/badge/Mar_del_Plata-8892B0?style=for-the-badge&labelColor=0A192F" alt="Mar del Plata, Argentina" />
 </p>
@@ -26,14 +26,14 @@ Esa segunda mitad se nota: filmo, edito y armo la identidad visual de cada proye
 así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 
 <p align="center">
-  <a href="https://alejandrobavaro.github.io/gondraworld-dev/"><img src="https://img.shields.io/badge/Ver_los_61_proyectos-64FFDA?style=for-the-badge&labelColor=0A192F&color=64FFDA" alt="Ver el porfolio" /></a>
+  <a href="https://alejandrobavaro.github.io/gondraworld-dev/"><img src="https://img.shields.io/badge/Ver_los_57_proyectos-64FFDA?style=for-the-badge&labelColor=0A192F&color=64FFDA" alt="Ver el porfolio" /></a>
   &nbsp;
   <a href="https://gondraworld-dev-servicios.netlify.app/"><img src="https://img.shields.io/badge/Gondra_World_Dev-0A192F?style=for-the-badge&labelColor=0A192F&color=8892B0" alt="Gondra World Dev" /></a>
 </p>
 
 <p align="center">
   <a href="https://alejandrobavaro.github.io/gondraworld-dev/">
-    <img src="https://raw.githubusercontent.com/alejandrobavaro/alejandrobavaro/main/proyectos.png" alt="Los 61 proyectos de Gondra World" width="100%" />
+    <img src="https://raw.githubusercontent.com/alejandrobavaro/alejandrobavaro/main/proyectos.png" alt="Los 57 proyectos de Gondra World" width="100%" />
   </a>
 </p>
 
@@ -55,7 +55,6 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | **Polirubro Don Juan** | Almacén, quiosco, librería y juguetería de barrio con pedido online. El catálogo completo del comercio en la web. |
 | **Deira** | Carteras de cuero personalizadas: colección, elección de materiales y color, y pedido a medida. |
 | **Plantitas de Elina** | Vivero especializado en plantas de interior, exterior y suculentas, con guía de cuidados y envío a domicilio. |
-| **Personaliza** | Plataforma para emprendedores que venden productos personalizados: el cliente arma su diseño y ve el resultado antes de comprar. |
 
 ### 02 · Gastronomía
 
@@ -139,7 +138,6 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | **Mi Agendita** | Calendario de pagos con recordatorios: cargás los vencimientos y no se te pasa ninguno. |
 | **Útiles Oficina** | Kit de herramientas para el día a día de oficina: calculadora, dólar hoy, temporizador, agenda de pagos y notas, todo en un lugar. |
 | **Tareas en Proceso** | Tablero Kanban para mover tareas por estado y ver de un vistazo en qué está cada cosa. |
-| **Coordinemos** | Coordinación de proyectos en equipo: seguimiento de avances, aportes de cada integrante y estado general del proyecto. |
 | **Mis Gastos** | Control de gastos mensuales: carga por categoría, totales del mes y comparación entre períodos. |
 | **Mis Ingresos** | Control de ingresos mensuales: registro por origen, totales y evolución mes a mes. |
 | **Dolar Chito** | Cotización del dólar en Argentina actualizada: oficial, blue y financieros en una sola pantalla. |
@@ -149,9 +147,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | Proyecto | Qué resuelve |
 |---|---|
 | **Tetris** | El Tetris clásico jugable en el navegador, con puntaje y niveles de velocidad. |
-| **La Rule** | Juego de la botella para reuniones: gira, elige y propone la prenda. |
 | **Chulus Games** | Colección de juegos interactivos de casino y entretenimiento para jugar online. |
-| **Ocho Escalones** | Juego de preguntas y respuestas por niveles: se avanza escalón por escalón hasta llegar al último. |
 
 ### 11 · Gondra World Dev
 
