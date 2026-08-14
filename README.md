@@ -34,7 +34,30 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 
 ## Los 61 proyectos
 
-### 01 · Eventos y Celebraciones
+### 01 · Tiendas y Comercios
+
+| Proyecto | Qué resuelve |
+|---|---|
+| [**Mundo Libros Digitales**](https://mundolibrosdigitales.com.ar/) | Tienda de ebooks y guías en PDF, EPUB y audiolibro. Entrega automática por email al pagar, panel del cliente para descargar y panel de administración con backend propio. |
+| [**Lina Bazar**](https://linatiendabazar.netlify.app/) | Tienda de bazar, decoración y artículos para el hogar. Catálogo navegable por ambiente y carrito de compra. |
+| [**Puchulita**](https://puchulitatiendamusicalinfantil.netlify.app/) | Tienda de instrumentos y juguetes musicales para chicos, con catálogo por edad y compra online. |
+| [**Ferí Usados**](https://feriusadostienda.netlify.app/) | Marketplace de artículos usados seleccionados: se publica, se busca por rubro y se cierra la venta dentro del sitio. |
+| [**Polirubro Don Juan**](https://polirubrodonjuan.netlify.app/) | Almacén, quiosco, librería y juguetería de barrio con pedido online. El catálogo completo del comercio en la web. |
+| [**Deira**](https://deira.netlify.app/) | Carteras de cuero personalizadas: colección, elección de materiales y color, y pedido a medida. |
+| [**Plantitas de Elina**](https://lasplantitasdeelina.netlify.app/) | Vivero especializado en plantas de interior, exterior y suculentas, con guía de cuidados y envío a domicilio. |
+| [**Personaliza**](https://personaliza.netlify.app/) | Plataforma para emprendedores que venden productos personalizados: el cliente arma su diseño y ve el resultado antes de comprar. |
+
+### 02 · Gastronomía
+
+| Proyecto | Qué resuelve |
+|---|---|
+| [**Casa del Mar**](https://casadelmar.com.ar/) | Estancia histórica de Mar del Plata con salón de eventos, casa de té y parrilla. Sitio institucional con galería, carta y consulta de fechas disponibles. |
+| [**90s Bar**](https://90sbar.netlify.app/) | Bar temático noventoso en Mar del Plata: carta de tragos, agenda de shows en vivo y reservas de mesa. |
+| [**Pirula Tequeños**](https://pirulatequenos.netlify.app/) | Tequeñería con pedido online: tequeños artesanales, versiones gourmet y combos, con armado del pedido y envío. |
+| [**Menú QR**](https://sistemaqrmenurpedidos.netlify.app/) | Menú digital por QR para restaurantes: el cliente escanea, pide desde la mesa y la comanda entra directo a cocina. Panel para administrar carta y pedidos. |
+| [**Only Tortas**](https://onlytortas.netlify.app/) | Tortas artesanales por encargo para cumpleaños y casamientos. Catálogo por tipo, armado del pedido y reserva con seña por Mercado Pago. |
+
+### 03 · Eventos y Celebraciones
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -48,50 +71,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Confirmar Asistencia**](https://confirmarasistenciaevento.netlify.app/) | Confirmación de asistencia online: el invitado responde desde el link y el organizador ve el conteo actualizado, con menús especiales y acompañantes. |
 | [**QR Social**](https://qrsocial.netlify.app/) | Red social privada del evento: se entra escaneando un QR y solo los invitados ven las fotos, los mensajes y el muro compartido. |
 
-### 02 · Gastronomía
-
-| Proyecto | Qué resuelve |
-|---|---|
-| [**Casa del Mar**](https://casadelmar.com.ar/) | Estancia histórica de Mar del Plata con salón de eventos, casa de té y parrilla. Sitio institucional con galería, carta y consulta de fechas disponibles. |
-| [**90s Bar**](https://90sbar.netlify.app/) | Bar temático noventoso en Mar del Plata: carta de tragos, agenda de shows en vivo y reservas de mesa. |
-| [**Pirula Tequeños**](https://pirulatequenos.netlify.app/) | Tequeñería con pedido online: tequeños artesanales, versiones gourmet y combos, con armado del pedido y envío. |
-| [**Menú QR**](https://sistemaqrmenurpedidos.netlify.app/) | Menú digital por QR para restaurantes: el cliente escanea, pide desde la mesa y la comanda entra directo a cocina. Panel para administrar carta y pedidos. |
-| [**Only Tortas**](https://onlytortas.netlify.app/) | Tortas artesanales por encargo para cumpleaños y casamientos. Catálogo por tipo, armado del pedido y reserva con seña por Mercado Pago. |
-
-### 03 · Tiendas y Comercios
-
-| Proyecto | Qué resuelve |
-|---|---|
-| [**Mundo Libros Digitales**](https://mundolibrosdigitales.com.ar/) | Tienda de ebooks y guías en PDF, EPUB y audiolibro. Entrega automática por email al pagar, panel del cliente para descargar y panel de administración con backend propio. |
-| [**Lina Bazar**](https://linatiendabazar.netlify.app/) | Tienda de bazar, decoración y artículos para el hogar. Catálogo navegable por ambiente y carrito de compra. |
-| [**Puchulita**](https://puchulitatiendamusicalinfantil.netlify.app/) | Tienda de instrumentos y juguetes musicales para chicos, con catálogo por edad y compra online. |
-| [**Ferí Usados**](https://feriusadostienda.netlify.app/) | Marketplace de artículos usados seleccionados: se publica, se busca por rubro y se cierra la venta dentro del sitio. |
-| [**Polirubro Don Juan**](https://polirubrodonjuan.netlify.app/) | Almacén, quiosco, librería y juguetería de barrio con pedido online. El catálogo completo del comercio en la web. |
-| [**Deira**](https://deira.netlify.app/) | Carteras de cuero personalizadas: colección, elección de materiales y color, y pedido a medida. |
-| [**Plantitas de Elina**](https://lasplantitasdeelina.netlify.app/) | Vivero especializado en plantas de interior, exterior y suculentas, con guía de cuidados y envío a domicilio. |
-| [**Personaliza**](https://personaliza.netlify.app/) | Plataforma para emprendedores que venden productos personalizados: el cliente arma su diseño y ve el resultado antes de comprar. |
-
-### 04 · Música
-
-| Proyecto | Qué resuelve |
-|---|---|
-| [**Almango Pop Music**](https://almangopopmusic.netlify.app/) | Banda de música original de Mar del Plata desde 1997: cinco discos propios, videoclips, cancioneros con acordes y karaoke. |
-| [**Almango Covers**](https://almangopopcovers.netlify.app/) | Banda de covers acústicos con más de 29 años en escena: repertorio de hits del pop y rock de los 70, 80 y 90, con agenda de shows. |
-| [**Alegondra Music**](https://alegondramusic.netlify.app/) | Sitio del solista de pop rock: canciones originales, videoclips y agenda de presentaciones. |
-| [**Manojo de Uvas**](https://manojodeuvas.netlify.app/) | Banda de rock de Mar del Plata desde 2001: canciones con letras y acordes, videoclips y Club de Fans. |
-| [**Rockola Chords**](https://rockola-chords.netlify.app/) | Cancionero online para músicos: miles de acordes, tablaturas y letras, con transposición de tono y vista en hoja A4 para tocar en vivo. |
-| [**MP3 DJ**](https://reproductormp3dj.netlify.app/) | Reproductor de música web con listado completo de temas y control de reproducción continua. |
-| [**Gondra Estudio**](https://gondraestudioturnossalaensayo.netlify.app/) | Salas de ensayo y estudio de grabación en Mar del Plata: equipamiento, acústica tratada y reserva de sala por horario desde la web. |
-
-### 05 · Audiovisual y Fotografía
-
-| Proyecto | Qué resuelve |
-|---|---|
-| [**Gondra Fotografía**](https://gondrafotografia.netlify.app/) | Sitio del fotógrafo: galerías por tipo de sesión, book online y contacto directo para reservar fecha. |
-| [**Gondra Live**](https://gondralivestreaming.netlify.app/) | Plataforma de transmisiones en vivo con programación anunciada y archivo de streams anteriores para ver on demand. |
-| [**VHS Videoclub**](https://vhsvideoclubonline.netlify.app/) | Videoclub retro online: catálogo de cine clásico y de culto con la estética de una videotienda de los 80. Un Netflix de otra época. |
-
-### 06 · Consorcios e Inmobiliaria
+### 04 · Consorcios e Inmobiliaria
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -102,7 +82,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Capacitaciones ADM**](https://capacitacionesadm.netlify.app/) | Formación para administradores de consorcios: cursos, material descargable y herramientas de gestión. |
 | [**Inmo System**](https://inmosystem.netlify.app/) | Sistema de gestión inmobiliaria: propiedades publicadas del lado público y contratos, planillas y rendiciones del lado administrativo. |
 
-### 07 · Automotor y Talleres
+### 05 · Automotor y Talleres
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -110,7 +90,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Taller Mecánico**](https://taller-mecanico-system.netlify.app/) | Sistema para talleres mecánicos: órdenes de trabajo, repuestos, clientes e historia clínica completa de cada vehículo. |
 | [**Taller de Emilio**](https://eltallerdeemilio.netlify.app/) | Carpintería y restauración: muebles y objetos con historia recuperados con técnicas artesanales. Galería de trabajos y pedido de presupuesto. |
 
-### 08 · Turnos y Servicios
+### 06 · Turnos y Servicios
 
 | Proyecto | Qué resuelve |
 |---|---|
@@ -118,6 +98,26 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | [**Turnos Canchas**](https://sistematurnoscanchas.netlify.app/) | Reserva de canchas de fútbol, pádel y tenis: grilla de horarios en vivo, reserva online y confirmación con seña del 50%. |
 | [**Felita Vet**](https://felitasistemvet.netlify.app/) | Sistema para centros de rehabilitación veterinaria: pacientes y dueños, turnos, tratamientos, productos y ventas en un solo lugar. |
 | [**Staff Service**](https://staffserviceparaelhogar.netlify.app/) | Directorio de oficios para el hogar: plomeros, electricistas, carpinteros. Búsqueda por rubro y zona, con perfiles y contacto directo. |
+
+### 07 · Audiovisual y Fotografía
+
+| Proyecto | Qué resuelve |
+|---|---|
+| [**Gondra Fotografía**](https://gondrafotografia.netlify.app/) | Sitio del fotógrafo: galerías por tipo de sesión, book online y contacto directo para reservar fecha. |
+| [**Gondra Live**](https://gondralivestreaming.netlify.app/) | Plataforma de transmisiones en vivo con programación anunciada y archivo de streams anteriores para ver on demand. |
+| [**VHS Videoclub**](https://vhsvideoclubonline.netlify.app/) | Videoclub retro online: catálogo de cine clásico y de culto con la estética de una videotienda de los 80. Un Netflix de otra época. |
+
+### 08 · Música
+
+| Proyecto | Qué resuelve |
+|---|---|
+| [**Almango Pop Music**](https://almangopopmusic.netlify.app/) | Banda de música original de Mar del Plata desde 1997: cinco discos propios, videoclips, cancioneros con acordes y karaoke. |
+| [**Almango Covers**](https://almangopopcovers.netlify.app/) | Banda de covers acústicos con más de 29 años en escena: repertorio de hits del pop y rock de los 70, 80 y 90, con agenda de shows. |
+| [**Alegondra Music**](https://alegondramusic.netlify.app/) | Sitio del solista de pop rock: canciones originales, videoclips y agenda de presentaciones. |
+| [**Manojo de Uvas**](https://manojodeuvas.netlify.app/) | Banda de rock de Mar del Plata desde 2001: canciones con letras y acordes, videoclips y Club de Fans. |
+| [**Rockola Chords**](https://rockola-chords.netlify.app/) | Cancionero online para músicos: miles de acordes, tablaturas y letras, con transposición de tono y vista en hoja A4 para tocar en vivo. |
+| [**MP3 DJ**](https://reproductormp3dj.netlify.app/) | Reproductor de música web con listado completo de temas y control de reproducción continua. |
+| [**Gondra Estudio**](https://gondraestudioturnossalaensayo.netlify.app/) | Salas de ensayo y estudio de grabación en Mar del Plata: equipamiento, acústica tratada y reserva de sala por horario desde la web. |
 
 ### 09 · Productividad y Finanzas
 
@@ -147,7 +147,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 
 | Proyecto | Qué resuelve |
 |---|---|
-| [**Gondra World HTML**](https://alejandrobavaro.github.io/gondraworld-dev/) | Este mismo portfolio en su versión HTML, publicado en GitHub Pages. |
+| [**Gondra World HTML**](https://alejandrobavaro.github.io/gondraworld-dev/) | Este mismo porfolio en su versión HTML, publicado en GitHub Pages. |
 | [**Gondra World Dev**](https://gondraworld-dev-servicios.netlify.app/) | Sitio comercial de Gondra World Dev: servicios de desarrollo web, tiendas online y sistemas a medida, con contratación y seña online. |
 
 ---
