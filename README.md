@@ -1,23 +1,23 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/alejandrobavaro/alejandrobavaro/main/banner.png" alt="Gondra World" width="100%" />
+  <img src="https://raw.githubusercontent.com/alejandrobavaro/alejandrobavaro/main/banner-gondraworlddev.png" alt="Gondra World Dev" width="100%" />
 </p>
 
-<h1 align="center">Ale Bavaro · Ale Gondra</h1>
+<h1 align="center">Gondra World Dev</h1>
 
 <p align="center">
-  <strong>Desarrollo web y sistemas a medida</strong><br />
-  Mar del Plata, Argentina
+  <strong>Webs, tiendas online y sistemas para negocios</strong><br />
+  Ale Bavaro (Ale Gondra) y Fabi Lutrario · Mar del Plata, Argentina
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/proyectos_publicados-57-64FFDA?style=for-the-badge&labelColor=0A192F" alt="57 proyectos publicados" />
-  <img src="https://img.shields.io/badge/rubros-11-64FFDA?style=for-the-badge&labelColor=0A192F" alt="11 rubros" />
+  <img src="https://img.shields.io/badge/proyectos_en_l%C3%ADnea-%2B130-64FFDA?style=for-the-badge&labelColor=0A192F" alt="Más de 130 proyectos en línea" />
+  <img src="https://img.shields.io/badge/rubros-%2B20-64FFDA?style=for-the-badge&labelColor=0A192F" alt="Más de 20 rubros" />
   <img src="https://img.shields.io/badge/Mar_del_Plata-8892B0?style=for-the-badge&labelColor=0A192F" alt="Mar del Plata, Argentina" />
 </p>
 
 ---
 
-Hago **sistemas web para negocios reales**. Cada proyecto tiene una parte pública
+Soy Ale, de **Gondra World Dev**. Hacemos **sistemas web para negocios reales**. Cada proyecto tiene una parte pública
 donde el negocio vende, una parte privada donde lo administra y —según el caso— un
 acceso propio para sus clientes.
 
@@ -26,14 +26,14 @@ Esa segunda mitad se nota: filmo, edito y armo la identidad visual de cada proye
 así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 
 <p align="center">
-  <a href="https://alejandrobavaro.github.io/gondraworld-dev/"><img src="https://img.shields.io/badge/Ver_los_57_proyectos-64FFDA?style=for-the-badge&labelColor=0A192F&color=64FFDA" alt="Ver el porfolio" /></a>
+  <a href="https://gondraworlddev.com.ar/proyectos"><img src="https://img.shields.io/badge/Ver_los_proyectos-64FFDA?style=for-the-badge&labelColor=0A192F&color=64FFDA" alt="Ver el porfolio" /></a>
   &nbsp;
-  <a href="https://gondraworld-dev-servicios.netlify.app/"><img src="https://img.shields.io/badge/Gondra_World_Dev-0A192F?style=for-the-badge&labelColor=0A192F&color=8892B0" alt="Gondra World Dev" /></a>
+  <a href="https://gondraworlddev.com.ar/"><img src="https://img.shields.io/badge/Gondra_World_Dev-0A192F?style=for-the-badge&labelColor=0A192F&color=8892B0" alt="Gondra World Dev" /></a>
 </p>
 
 <p align="center">
   <a href="https://alejandrobavaro.github.io/gondraworld-dev/">
-    <img src="https://raw.githubusercontent.com/alejandrobavaro/alejandrobavaro/main/proyectos.png" alt="Los 57 proyectos de Gondra World" width="100%" />
+    <img src="https://raw.githubusercontent.com/alejandrobavaro/alejandrobavaro/main/proyectos.png" alt="Algunos de los proyectos de Gondra World Dev" width="100%" />
   </a>
 </p>
 
@@ -43,6 +43,9 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 ---
 
 ## Qué hay hecho
+
+Una selección. La lista completa, con los links, está en
+[gondraworlddev.com.ar/proyectos](https://gondraworlddev.com.ar/proyectos).
 
 ### 01 · Tiendas y Comercios
 
@@ -104,7 +107,7 @@ así que las webs salen con su diseño, sus fotos y sus videos hechos acá.
 | Proyecto | Qué resuelve |
 |---|---|
 | **Turnos Banco** | Gestión de colas y prioridades: el cliente saca turno en el kiosko y sigue la atención en las pantallas de sala. Panel para los puestos de atención. |
-| **Turnos Canchas** | Reserva de canchas de fútbol, pádel y tenis: grilla de horarios en vivo, reserva online y confirmación con seña del 50%. |
+| **Turno Seguro** | Reserva de canchas de fútbol, pádel y tenis: grilla de horarios en vivo, reserva online y confirmación con seña del 50%. |
 | **Felita Vet** | Sistema para centros de rehabilitación veterinaria: pacientes y dueños, turnos, tratamientos, productos y ventas en un solo lugar. |
 | **Staff Service** | Directorio de oficios para el hogar: plomeros, electricistas, carpinteros. Búsqueda por rubro y zona, con perfiles y contacto directo. |
 
@@ -199,6 +202,10 @@ Además del código, hago música desde 1997: cinco discos con Almango Pop Music
 shows con Almango Pop Covers, un proyecto solista y una banda de rock con amigos.
 Varias de las webs de arriba son de esos proyectos.
 
+[Instagram](https://instagram.com/alegondramusic) ·
+[YouTube](https://youtube.com/@almangopopmusic) ·
+[Facebook](https://www.facebook.com/gondraestudio/)
+
 ---
 
 ## Contacto
@@ -206,12 +213,11 @@ Varias de las webs de arriba son de esos proyectos.
 ¿Necesitás un sistema para tu negocio?
 
 <p align="center">
-  <a href="https://gondraworld-dev-servicios.netlify.app/"><strong>gondraworld-dev-servicios.netlify.app</strong></a>
+  <a href="https://gondraworlddev.com.ar/"><strong>gondraworlddev.com.ar</strong></a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alejandro-bavaro-a87a66235">LinkedIn</a> ·
-  <a href="https://instagram.com/alegondramusic">Instagram</a> ·
-  <a href="https://youtube.com/@almangopopmusic">YouTube</a> ·
-  <a href="https://www.facebook.com/gondraestudio/">Facebook</a>
+  <a href="https://www.instagram.com/gondraworlddev/">Instagram</a> ·
+  <a href="https://www.youtube.com/@gondraworlddev">YouTube</a>
 </p>
