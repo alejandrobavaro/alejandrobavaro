@@ -83,15 +83,10 @@ Una selección. La lista completa, con los links, está en
 | **Confirmar Asistencia** | Confirmación de asistencia online: el invitado responde desde el link y el organizador ve el conteo actualizado, con menús especiales y acompañantes. |
 | **QR Social** | Red social privada del evento: se entra escaneando un QR y solo los invitados ven las fotos, los mensajes y el muro compartido. |
 
-### 04 · Consorcios e Inmobiliaria
+### 04 · Inmobiliaria
 
 | Proyecto | Qué resuelve |
 |---|---|
-| **Grupo Administración Bavaro** | Administración de consorcios de Mar del Plata: sitio institucional con portal privado para propietarios, expensas y planificación de mantenimiento. |
-| **Expensas** | Plataforma privada de administración de consorcios: liquidación de expensas, carga de reclamos y acceso de cada propietario a su cuenta. |
-| **Asambleas** | Asambleas de consorcio digitales: toma de asistencia, cálculo automático de quórum, votación por ítem y exportación del acta. |
-| **Datos Rápidos** | Gestión documental para administraciones: digitaliza y ordena la documentación de cada edificio para encontrarla al instante. |
-| **Capacitaciones ADM** | Formación para administradores de consorcios: cursos, material descargable y herramientas de gestión. |
 | **Inmo System** | Sistema de gestión inmobiliaria: propiedades publicadas del lado público y contratos, planillas y rendiciones del lado administrativo. |
 
 ### 05 · Automotor y Talleres
@@ -185,8 +180,8 @@ edición de video y fotografía · identidad visual.
 
 **Primero el negocio, después el código.** Antes de escribir una línea entiendo cómo
 vende, cobra y se organiza el cliente. Por eso ningún sistema es una plantilla
-rellenada: el de la concesionaria maneja stock y alquileres, el del taller maneja
-historia clínica de cada auto, el del consorcio maneja quórum y votaciones.
+rellenada: el de la concesionaria maneja stock y alquileres y el del taller
+maneja la historia clínica de cada auto.
 
 **La parte visual también la hago yo.** Logo, fotos, video, animaciones. El cliente
 no tiene que salir a buscar un diseñador aparte.
@@ -217,7 +212,9 @@ Varias de las webs de arriba son de esos proyectos.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alejandro-bavaro-a87a66235">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/company/gondraworlddev">LinkedIn de la empresa</a> ·
+  <a href="https://www.linkedin.com/in/alejandro-bavaro">LinkedIn de Ale</a> ·
   <a href="https://www.instagram.com/gondraworlddev/">Instagram</a> ·
+  <a href="https://www.facebook.com/gondraworlddev">Facebook</a> ·
   <a href="https://www.youtube.com/@gondraworlddev">YouTube</a>
 </p>
